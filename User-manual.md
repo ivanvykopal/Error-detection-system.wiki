@@ -42,3 +42,5 @@ The principle of operation of the console version is similar to the graphical ve
 _Analysis screen_
 
 After specifying the analysis option, the system prompts for the path to the file or directory with the source codes and after specifying the absolute path, the source code analysis starts, and this information is notified to the user via the console, image below. Once the analysis is complete, the resulting CSV files are created, and these files are available to the user.
+
+_Result screen_
