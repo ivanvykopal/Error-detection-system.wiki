@@ -28,7 +28,7 @@ _Analysis selection screen_
 <p align="justify">After selecting one of the options, another screen corresponding to the category the user has selected will appear. Whether it is an analysis of one or multiple source codes, the user can, through the screen, select the path to the file or directory containing the source code. After selecting the source code or source code directory, the analysis can be started.</p>
 
 <img src="https://github.com/ivanvykopal/Error-detection-system/blob/master/Images/Analysis1Window.png" alt="Screens for selecting the path to source files" width="500"/>
-<img src="https://github.com/ivanvykopal/Error-detection-system/blob/master/Images/Analysis2Window.png" alt="Screens for selecting the path to source files" width="502"/>
+<img src="https://github.com/ivanvykopal/Error-detection-system/blob/master/Images/Analysis2Window.png" alt="Screens for selecting the path to source files" width="500"/>
 
 _Screens for selecting the path to source files_
 
