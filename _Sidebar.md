@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home]()
+* [Home](https://github.com/ivanvykopal/Error-detection-system/wiki)
 
 **Installation and User manual**
 
