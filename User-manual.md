@@ -25,7 +25,7 @@ _Language selection screen_
 _Analysis selection screen_
 
 
-<p align="justify">After selecting one of the options, another screen corresponding to the category the user has selected will appear. Whether it is an analysis of one or multiple source codes, the user can, through the screen, select the path to the file or directory containing the source code. After selecting the source code or source code directory, the analysis can be started.</p>
+<p align="justify">After selecting one of the options, another screen corresponding to the user's selected category will appear. Whether it is an analysis of one or multiple source codes, the user can, through the screen, select the path to the file or directory containing the source code. After selecting the source code or source code directory, the analysis can be started.</p>
 
 <img src="https://github.com/ivanvykopal/Error-detection-system/blob/master/Images/Analysis1Window.png" alt="Screens for selecting the path to source files" width="500"/>
 <img src="https://github.com/ivanvykopal/Error-detection-system/blob/master/Images/Analysis2Window.png" alt="Screens for selecting the path to source files" width="500"/>
@@ -40,7 +40,7 @@ _Screens for selecting the path to source files_
 
 _Screen with identified errors_
 
-<p align="justify">The last screen is the error statistics screen, where the statistics are calculated. Also in this section, it is possible to view the errors for individual source codes, however in this case, only the summary statistics for the selected source code are displayed, these statistics for a single source code can be seen in the first table in the image below. The second table, which is located on that screen, lists all the errors that have been detected in the source codes. For each error, the total number of errors are listed along with their percentage in relation to the total number of errors. This data is found in the Frequency of errors column. The next column, Number of files, contains statistics on the number of source codes in which the error occurred, together with the percentage in relation to the number of files analyzed. The last piece of information that is shown on the screen is the average number of errors for the source code.</p>
+<p align="justify">The last screen is the error statistics screen, where the statistics are calculated. Also in this section, it is possible to view the errors for individual source codes, however in this case, only the summary statistics for the selected source code are displayed, these statistics for a single source code can be seen in the first table in the image below. The second table, which is located on that screen, lists all the errors that have been detected in the source codes. For each error, the total number of errors is listed along with their percentage relative to the total number of errors. This data is found in the Frequency of errors column. The next column, Number of files, contains statistics on the number of source codes in which the error occurred and the percentage in relation to the number of files analyzed. The last piece of information that is shown on the screen is the average number of errors for the source code.</p>
 
 <img src="https://github.com/ivanvykopal/Error-detection-system/blob/master/Images/StatisticsWindow.png" alt="Statistics screen" width="850"/>
 
